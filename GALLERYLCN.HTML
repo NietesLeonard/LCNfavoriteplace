@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery - My Favorite Province</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f6f9;
+      }
+
+      /* HEADER */
+      .header {
+        background: #006633;
+        border-bottom: 25px solid #96b441;
+        padding: 20px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      .logo {
+        width: 75px;
+        height: 75px;
+        border-radius: 50%;
+        object-fit: cover;
+        background: white;
+        border: 2px solid #96b441;
+      }
+
+      .header-text {
+        flex: 1;
+      }
+
+      .title-box {
+        background: white;
+        border-radius: 50px;
+        padding: 10px 30px;
+        text-align: center;
+        max-width: 350px;
+      }
+
+      .title-box h1 {
+        margin: 0;
+        font-size: 28px;
+        color: #96b441;
+      }
+
+      .subtitle {
+        color: white;
+        font-size: 14px;
+        margin: 8px 0 0 0;
+      }
+
+      .menu {
+        background: #006633;
+        padding: 30px 20px;
+        text-align: center;
+      }
+
+      .menu a {
+        display: inline-block;
+        background: white;
+        color: #96b441;
+        font-weight: bold;
+        text-decoration: none;
+        padding: 10px 35px;
+        margin: 8px;
+        border-radius: 50px;
+      }
+
+      .menu a:hover {
+        background: #96b441;
+        color: white;
+      }
+
+      /* GALLERY */
+      .gallery {
+        max-width: 900px;
+        margin: 30px auto;
+        padding: 0 20px;
+      }
+
+      .gallery h2 {
+        text-align: center;
+        color: #006633;
+      }
+
+      .photo-row {
+        display: flex;
+        align-items: center;
+        gap: 25px;
+        background: white;
+        padding: 20px;
+        margin-bottom: 25px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      .photo-row.reverse {
+        flex-direction: row-reverse;
+      }
+
+      .photo-box {
+        width: 350px;
+        height: 250px;
+        overflow: hidden;
+        border-radius: 10px;
+        flex-shrink: 0;
+      }
+
+      .photo-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.3s;
+      }
+
+      .photo-box:hover img {
+        transform: scale(1.1);
+      }
+
+      .photo-caption {
+        flex: 1;
+        font-size: 18px;
+        font-weight: bold;
+        color: #006633;
+      }
+
+      /* FOOTER (COPYRIGHT BAR) */
+      .footer {
+        background: #006633;
+        border-top: 10px solid #96b441;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 0px;
+      }
+
+      .footer p {
+        margin: 5px 0;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="header">
+      <img src="LCN LOGO.png" alt="L.C.N Logo" class="logo" />
+
+      <div class="header-text">
+        <div class="title-box">
+          <h1>My Favorite Province</h1>
+        </div>
+        <p class="subtitle">
+          A Website Talking About the Natural Beauty of the Province of
+          Antique From Visayas Philippines
+        </p>
+      </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <div class="menu">
+      <a href="HOMELCN.HTML">Home</a>
+      <a href="ABOUTLCN.HTML">About</a>
+      <a href="GALLERYLCN.HTML">Gallery</a>
+      <a href="CONTACTLCN.HTML">Contact</a>
+    </div>
+
+    <div class="gallery">
+      <h2>Gallery</h2>
+
+      <div class="photo-row">
+        <div class="photo-box"><img src="Antique_province_1918_map.jpg" alt="Photo 1" /></div>
+        <div class="photo-caption">The 1918 map of Antique Province comes from Volume I (Geography, History, and Climatology) 
+            of the 1918 Census of the Philippine Islands (published around 1920 by 
+            the Census Office of the Philippine Islands). It shows Antique's boundaries, 
+            towns, rivers, relief/terrain, neighboring provinces, and census statistics during 
+            the American colonial era.</div>
+      </div>
+
+      <div class="photo-row reverse">
+        <div class="photo-box"><img src="Tibiao,_Antique_(P._Martin)_-_Flickr.jpg" alt="Photo 2" /></div>
+        <div class="photo-caption">Tibiao, officially the Municipality of Tibiao, 
+            is a municipality in the province of Antique, Philippines. 
+            According to the 2024 census, it has a population of 29,608 people.</div>
+      </div>
+
+      <div class="photo-row">
+        <div class="photo-box"><img src="MT._Madja-as_of_Antique.jpg" alt="Photo 3" /></div>
+        <div class="photo-caption">Mount Madja-as is the highest peak on the island of Panay and Western Visayas 
+            region in the Philippines, second highest mountain in the entire Visayas, 
+            after Mount Kanlaon on Negros. With an elevation of 6,946 feet (2,117 meters) a
+            bove sea level, it is the 61st-highest peak of an island in the world and the 
+            9th-most prominent mountain in the Philippines.</div>
+      </div>
+
+      <div class="photo-row reverse">
+        <div class="photo-box"><img src="Mararison_Island_Culasi_Antique_02.jpg" alt="Photo 4" /></div>
+        <div class="photo-caption">Mararison, also known as Malalison, is a small island and a barangay 
+            in Culasi in the Antique Province, on the island of Panay in the Philippines.</div>
+      </div>
+
+      <div class="photo-row">
+        <div class="photo-box"><img src="Cold_Spring.jpg" alt="Photo 5" /></div>
+        <div class="photo-caption">Pandan, officially the Municipality of Pandan (Kinaray-a: Banwa kang Pandan; Hiligaynon:
+             Banwa sang Pandan; Aklanon: Banwa it Pandan; Tagalog: Bayan ng Pandan), 
+             is a municipality in the province of Antique, Philippines. According to the 2024 census, 
+             it has a population of 37,325 people.</div>
+      </div>
+
+      <div class="photo-row reverse">
+        <div class="photo-box"><img src="Anini-y_Church.jpg" alt="Photo 6" /></div>
+        <div class="photo-caption">Anini-y, officially the Municipality of Anini-y, is a municipality in the province of Antique,
+             Philippines. According to the 2024 census, it has a population of 22,713 people, 
+             making it 14th most populous municipality in the province of Antique.</div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>Student Name: Nietes, Leonard C.</p>
+      <p>Course and Section: BSCS 1-A</p>
+      <p>&copy; 2026 My Favorite Province. All rights reserved.</p>
+    </div>
+  </body>
+</html>
